@@ -1,0 +1,1 @@
+![ClipItSchema](https://user-images.githubusercontent.com/76127850/137959247-f977561c-5f5b-4876-9e1c-0d23f4c1d411.png)
